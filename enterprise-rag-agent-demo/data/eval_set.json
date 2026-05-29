@@ -1,0 +1,30 @@
+[
+  {
+    "question": "公司年假怎么计算？",
+    "expected_doc_id": null,
+    "expected_keywords": ["工龄", "10"],
+    "department": "public",
+    "permission_level": 1
+  },
+  {
+    "question": "线上一级核心服务的可用性目标是多少？",
+    "expected_doc_id": null,
+    "expected_keywords": ["99.95"],
+    "department": "engineering",
+    "permission_level": 2
+  },
+  {
+    "question": "一线城市出差住宿报销上限是多少？",
+    "expected_doc_id": null,
+    "expected_keywords": ["600"],
+    "department": "finance",
+    "permission_level": 2
+  },
+  {
+    "question": "试用期员工有年假吗？",
+    "expected_doc_id": null,
+    "expected_keywords": ["试用期"],
+    "department": "public",
+    "permission_level": 1
+  }
+]
